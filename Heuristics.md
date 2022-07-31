@@ -1,0 +1,2 @@
+A heuristic is an intuition about the way we solve problem. It is an educated guess and allows approximate solutions to complex problems. Often there is too much data to sift through in order to come to a solution in a timely manner, so a heuristic algorithm is used to trade exactness for speed. However, because heuristics are based on individual rules unique to the problem they are solving, the specifics of the heuristics vary from problem to problem.
+ 
